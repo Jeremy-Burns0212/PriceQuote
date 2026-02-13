@@ -8,10 +8,14 @@ namespace PriceQuote.Controllers
     {
         public IActionResult Index()
         {
-            return View();
+            return View(new PriceQuoteObjects());
         }
-
-        public IActionResult Privacy()
+        [HttpPost]
+        public IActionResult Index(PriceQuoteObjects model)
+        {
+            return View(model);
+		}
+		public IActionResult Privacy()
         {
             return View();
         }

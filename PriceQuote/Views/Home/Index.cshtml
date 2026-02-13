@@ -1,14 +1,34 @@
-﻿@{
-    ViewData["Title"] = "Price Quotation";
+﻿@model PriceQuoteObjects
+
+@{
+    ViewData["Title"] = "Home Page";
 }
 
-<div class="text-right">
-    <h1 class="page-title">Price Quotation</h1>
-    <p></p>
-</div>
-<div class="form-grid">
-    <div class="label-col">Subtotal:</div>
-    <div class="input-col">
-        <input type="text" />
-    </div>
-</div>
+<form asp-action="Index" method="post">
+	<h1 class="page-title">Price Quotation</h1>
+	<div class="form-row">
+		<label asp-for="Subtotal">Subtotal:</label>
+			<input type="number" asp-for="Subtotal" />
+	</div>
+	<br />
+	<div class="form-row">
+		<label asp-for="DiscountPercent">Discount Percent:</label>
+			<input type="number" asp-for="DiscountPercent" />
+	</div>
+	<br />
+	<div class="form-row">
+		<label asp-for="DiscountAmount">Discount Amount:</label>
+			<label>@Model.DiscountAmount.ToString("C2")</label>
+	</div>
+	<br />
+	<div class="form-row">
+		<label asp-for="Total">Total:</label>
+		<label>@Model.Total.ToString("C2")</label>
+	</div>
+	<br />
+	<div> 
+		<button type="submit">Calculate</button> 
+		<a asp-action="Index" class="clear-link">Clear</a>
+
+	</div>
+</form>

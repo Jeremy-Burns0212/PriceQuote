@@ -1,44 +1,91 @@
 html {
-  font-size: 14px;
+    font-size: 14px;
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f5f7fa;
 }
 
 @media (min-width: 768px) {
-  html {
-    font-size: 16px;
-  }
-}
-
-.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
-  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
-}
-
-html {
-  position: relative;
-  min-height: 100%;
+    html {
+        font-size: 16px;
+    }
 }
 
 body {
-  margin-bottom: 60px;
+    margin-bottom: 60px;
+    color: #1a1a1a;
 }
 
-.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
-  color: var(--bs-secondary-color);
-  text-align: end;
+.btn:focus,
+.btn:active:focus,
+.btn-link.nav-link:focus,
+.form-control:focus,
+.form-check-input:focus {
+    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #4a90e2;
+    border-color: #4a90e2;
 }
 
-.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
-  text-align: start;
+.form-floating > .form-control-plaintext::placeholder,
+.form-floating > .form-control::placeholder {
+    color: #6c757d;
+    text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder,
+.form-floating > .form-control:focus::placeholder {
+    text-align: start;
 }
 
 .page-title {
     margin-top: 40px;
-    margin-left: -30px;
-    color: darkblue;
-    font-size: 40px;
+    margin-left: 0;
+    color: #0a3d91;
+    font-size: 42px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-align: center;
 }
 
-.CalcFormTable {
+.form-row {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    align-items: center;
+    margin-bottom: 18px;
+    gap: 20px;
+}
+
+    .form-row label {
+        font-weight: 600;
+        font-size: 1.1rem;
+        color: #0a3d91;
+    }
+
+.form-control,
+.output-box {
+    padding: 8px 12px;
+    background: white;
+    border: 1px solid #d0d7e2;
+    border-radius: 6px;
+    font-size: 1rem;
+    min-height: 38px;
+}
+
+.output-box {
     display: flex;
     align-items: center;
-    gap: 10px;
+}
+
+.btn-primary {
+    background-color: #0a3d91;
+    border-color: #0a3d91;
+    padding: 10px 22px;
+    font-size: 1.1rem;
+    border-radius: 6px;
+}
+
+    .btn-primary:hover {
+        background-color: #08407d;
+        border-color: #08407d;
+    }
+.clear-link {
+    margin-left: 10px;
 }
